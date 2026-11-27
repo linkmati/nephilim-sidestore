@@ -1,0 +1,44 @@
+{
+  "name": "Nephilim",
+  "identifier": "com.matiasbay.nephilim.source",
+  "subtitle": "Builds of Nephilim for iOS",
+  "description": "SideStore / AltStore source for Nephilim iOS builds.",
+  "iconURL": "https://raw.githubusercontent.com/linkmati/nephilim-sidestore/main/icon.png",
+  "tintColor": "#8B1E1E",
+  "headerURL": "https://raw.githubusercontent.com/linkmati/nephilim-sidestore/main/icon.png",
+  "website": "https://github.com/linkmati/nephilim-sidestore",
+  "apps": [
+    {
+      "name": "Nephilim",
+      "bundleIdentifier": "com.matiasbay.nephilim",
+      "developerName": "Matias Bay",
+      "subtitle": "Nephilim",
+      "localizedDescription": "Nephilim for iOS.",
+      "iconURL": "https://raw.githubusercontent.com/linkmati/nephilim-sidestore/main/icon.png",
+      "tintColor": "#8B1E1E",
+      "category": "games",
+      "version": "0.8",
+      "buildVersion": "0.8",
+      "versionDate": "2026-11-27T12:56:00Z",
+      "versionDescription": "Build 0.8",
+      "downloadURL": "https://github.com/linkmati/nephilim-sidestore/releases/download/v0.8/Nephilim.ipa",
+      "size": 47415341,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "0.8",
+          "buildVersion": "0.8",
+          "date": "2026-11-27T12:56:00Z",
+          "localizedDescription": "Build 0.8",
+          "downloadURL": "https://github.com/linkmati/nephilim-sidestore/releases/download/v0.8/Nephilim.ipa",
+          "size": 47415341,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
