@@ -117,6 +117,11 @@
     box-shadow: 0 8px 22px rgba(139, 30, 30, .38);
   }
   .btn-secondary { background: var(--card); }
+  .btn-web {
+    background: linear-gradient(180deg, #1ed39f, #0e5c4a);
+    color: #041510;
+    border-color: rgba(255,255,255,.16);
+  }
   .btn-ghost {
     background: transparent;
     color: var(--muted);
@@ -279,6 +284,10 @@
     </div>
   </div>
 
+  <a id="wikirag-web-btn" class="btn btn-web" href="./wikirag.html">
+    Abrir WikiRAG Web (Navegador)
+  </a>
+
   <a id="wikirag-install-btn" class="btn btn-primary" href="sidestore://install?url=https://github.com/linkmati/nephilim-sidestore/releases/download/wikirag-v1.0.2/WikiRAG.ipa">
     Instalar en SideStore
   </a>
@@ -311,10 +320,6 @@
 
 <script>
 (function () {
-  // URLs are permanent GitHub URLs, so they are used verbatim regardless of
-  // where the page is hosted (including linkmati.github.io).
-  var installBtn = document.getElementById("install-btn");
-  var sourceBtn = document.getElementById("source-btn");
   var sourceInput = document.getElementById("source-url");
   var copyBtn = document.getElementById("copy-btn");
   var toast = document.getElementById("toast");
@@ -345,7 +350,6 @@
     }
   });
 
-  // Keep in-Safari taps from being hijacked by a long-press menu on the inputs.
   sourceInput.addEventListener("focus", function () { sourceInput.select(); });
 })();
 </script>
