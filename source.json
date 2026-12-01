@@ -39,6 +39,38 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "WikiRAG",
+      "bundleIdentifier": "com.linkmati.wikiragmobile",
+      "developerName": "Matias Bay",
+      "subtitle": "Offline Wikipedia RAG",
+      "localizedDescription": "Offline Wikipedia RAG (BM25 + 64-dim int8 IVF + Qwen3 Metal)",
+      "iconURL": "https://raw.githubusercontent.com/linkmati/nephilim-sidestore/main/wikirag-icon.png",
+      "tintColor": "#8B1E1E",
+      "category": "utilities",
+      "version": "1.0.0",
+      "buildVersion": "1",
+      "versionDate": "2026-12-01T13:15:00Z",
+      "versionDescription": "WikiRAG 1.0.0",
+      "downloadURL": "https://github.com/linkmati/nephilim-sidestore/releases/download/wikirag-v1.0.0/WikiRAG.ipa",
+      "size": 4833139,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-01T13:15:00Z",
+          "localizedDescription": "WikiRAG 1.0.0",
+          "downloadURL": "https://github.com/linkmati/nephilim-sidestore/releases/download/wikirag-v1.0.0/WikiRAG.ipa",
+          "size": 4833139,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ]
 }

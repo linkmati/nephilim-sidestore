@@ -179,6 +179,19 @@
     padding: 1px 5px;
     border-radius: 5px;
   }
+  .app-section + .app-section {
+    margin-top: 34px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+  }
+  .section-label {
+    margin: 0 2px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
   .toast {
     position: fixed;
     left: 50%;
@@ -200,6 +213,9 @@
 </head>
 <body>
 <div class="wrap">
+
+  <section class="app-section">
+  <p class="section-label">Nephilim</p>
 
   <div class="app-header">
     <img class="icon" src="https://raw.githubusercontent.com/linkmati/nephilim-sidestore/main/icon.png" alt="Nephilim icon" width="84" height="84">
@@ -235,6 +251,46 @@
   <a id="download-btn" class="btn btn-ghost" href="https://github.com/linkmati/nephilim-sidestore/releases/download/v0.8/Nephilim.ipa" download>
     Descargar Nephilim.ipa
   </a>
+  </section>
+
+  <section class="app-section">
+  <p class="section-label">WikiRAG</p>
+
+  <div class="app-header">
+    <img class="icon" src="https://raw.githubusercontent.com/linkmati/nephilim-sidestore/main/wikirag-icon.png" alt="WikiRAG icon" width="84" height="84">
+    <div class="titles">
+      <h1>WikiRAG (v1.0.0)</h1>
+      <span class="badge">1.0.0 &middot; iOS 17+</span>
+    </div>
+  </div>
+
+  <div class="meta">
+    <div class="meta-row">
+      <span class="meta-label">Tama&ntilde;o</span>
+      <span class="meta-value">4.8 MB</span>
+    </div>
+    <div class="meta-row">
+      <span class="meta-label">Bundle ID</span>
+      <span class="meta-value" style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;">com.linkmati.wikiragmobile</span>
+    </div>
+    <div class="meta-row">
+      <span class="meta-label">Versi&oacute;n</span>
+      <span class="meta-value">1.0.0</span>
+    </div>
+  </div>
+
+  <a id="wikirag-install-btn" class="btn btn-primary" href="sidestore://install?url=https://github.com/linkmati/nephilim-sidestore/releases/download/wikirag-v1.0.0/WikiRAG.ipa">
+    Instalar en SideStore
+  </a>
+
+  <a id="wikirag-source-btn" class="btn btn-secondary" href="sidestore://source?url=https://raw.githubusercontent.com/linkmati/nephilim-sidestore/main/source.json">
+    A&ntilde;adir Source a SideStore
+  </a>
+
+  <a id="wikirag-download-btn" class="btn btn-ghost" href="https://github.com/linkmati/nephilim-sidestore/releases/download/wikirag-v1.0.0/WikiRAG.ipa" download>
+    Descargar WikiRAG.ipa
+  </a>
+  </section>
 
   <div class="url-box">
     <label for="source-url">Source URL (para copiar)</label>
